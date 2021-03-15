@@ -4,5 +4,5 @@
 
 <details>
 <summary>메인화면</summary>
-<img src="https://user-images.githubusercontent.com/66257825/111193883-0068fd00-85fe-11eb-8823-cca11e129dde.gif" width="150" height="150">
+<img src="https://user-images.githubusercontent.com/66257825/111193883-0068fd00-85fe-11eb-8823-cca11e129dde.gif" width="600" height="1000">
 </details>
