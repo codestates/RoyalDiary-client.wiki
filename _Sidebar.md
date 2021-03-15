@@ -1,6 +1,6 @@
 - [홈](https://github.com/codestates/RoyalDiary-client/wiki/%ED%99%88)
 - 팀
-  - (Working)[https://github.com/codestates/RoyalDiary-client/wiki/Working%E2%9C%8F%EF%B8%8F]
+  - [Working](https://github.com/codestates/RoyalDiary-client/wiki/Working%E2%9C%8F%EF%B8%8F)
   - Team Rule
 - 기획
   - Requirements
