@@ -6,7 +6,7 @@
   - [Requirements](https://github.com/codestates/RoyalDiary-client/wiki/Requirements)
   - [DB schema](https://github.com/codestates/RoyalDiary-client/wiki/DB-Schema)
   - [UI Design](https://github.com/codestates/RoyalDiary-client/wiki/UI-Design)
-  - Final Web View
+  - [Final Web View](https://github.com/codestates/RoyalDiary-client/wiki/Final-Web-View)
   - [API](https://github.com/codestates/RoyalDiary-client/wiki/API)
   - [FlowChart](https://github.com/codestates/RoyalDiary-client/wiki/FlowChart)
 - [기술 레퍼런스](https://github.com/codestates/RoyalDiary-client/wiki/%EA%B8%B0%EC%88%A0-%EB%A0%88%ED%8D%BC%EB%9F%B0%EC%8A%A4)
