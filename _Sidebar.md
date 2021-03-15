@@ -1,4 +1,5 @@
 - 홈
 - 팀
-
+ - Working
+ - Team Rule
 - 기획
