@@ -1,5 +1,5 @@
 - [홈](https://github.com/codestates/RoyalDiary-client/wiki/%ED%99%88)
-- 팀
+- [팀](https://github.com/codestates/RoyalDiary-client/wiki/%ED%8C%80)
   - [Working](https://github.com/codestates/RoyalDiary-client/wiki/Working%E2%9C%8F%EF%B8%8F)
   - [Team Rule](https://github.com/codestates/RoyalDiary-client/wiki/Team-Rule)
 - [기획](https://github.com/codestates/RoyalDiary-client/wiki/%EA%B8%B0%ED%9A%8D)
