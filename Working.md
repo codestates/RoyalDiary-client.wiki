@@ -1,7 +1,10 @@
 <details>
 <summary>송정현</summary>
 
- - 하하
-   - 호호
+ - Position : Team Leader, Front End
+ - Stack : Deploy, React-Hooks, TypeScript, 
+ - Contributions
+   - **Basic**
+     + 아이디어 기획
 
 </details>
