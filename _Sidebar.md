@@ -2,7 +2,7 @@
 - 팀
   - [Working](https://github.com/codestates/RoyalDiary-client/wiki/Working%E2%9C%8F%EF%B8%8F)
   - [Team Rule](https://github.com/codestates/RoyalDiary-client/wiki/Team-Rule)
-- 기획
+- [기획](https://github.com/codestates/RoyalDiary-client/wiki/%EA%B8%B0%ED%9A%8D)
   - [Requirements](https://github.com/codestates/RoyalDiary-client/wiki/Requirements)
   - [DB schema](https://github.com/codestates/RoyalDiary-client/wiki/DB-Schema)
   - [UI Design](https://github.com/codestates/RoyalDiary-client/wiki/UI-Design)
