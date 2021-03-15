@@ -3,3 +3,10 @@
   - Working
   - Team Rule
 - 기획
+  - Requirements
+  - DB schema
+  - UI Design
+  - Final Web View
+  - API
+  - FlowChart
+- 기술 레퍼런스
