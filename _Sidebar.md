@@ -1,5 +1,5 @@
 - 홈
 - 팀
- - Working
- - Team Rule
+  - Working
+  - Team Rule
 - 기획
