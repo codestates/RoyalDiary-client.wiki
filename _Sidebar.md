@@ -1,12 +1,12 @@
 - [홈](https://github.com/codestates/RoyalDiary-client/wiki/%ED%99%88)
 - 팀
   - [Working](https://github.com/codestates/RoyalDiary-client/wiki/Working%E2%9C%8F%EF%B8%8F)
-  - Team Rule
+  - [Team Rule](https://github.com/codestates/RoyalDiary-client/wiki/Team-Rule)
 - 기획
-  - Requirements
-  - DB schema
-  - UI Design
+  - [Requirements](https://github.com/codestates/RoyalDiary-client/wiki/Requirements)
+  - [DB schema](https://github.com/codestates/RoyalDiary-client/wiki/DB-Schema)
+  - [UI Design](https://github.com/codestates/RoyalDiary-client/wiki/UI-Design)
   - Final Web View
-  - API
-  - FlowChart
-- 기술 레퍼런스
+  - [API](https://github.com/codestates/RoyalDiary-client/wiki/API)
+  - [FlowChart](https://github.com/codestates/RoyalDiary-client/wiki/FlowChart)
+- [기술 레퍼런스](https://github.com/codestates/RoyalDiary-client/wiki/%EA%B8%B0%EC%88%A0-%EB%A0%88%ED%8D%BC%EB%9F%B0%EC%8A%A4)
