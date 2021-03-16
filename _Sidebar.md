@@ -1,4 +1,4 @@
-- [홈](https://github.com/codestates/RoyalDiary-client/wiki/%ED%99%88)
+- [홈](https://github.com/codestates/RoyalDiary-client/wiki/)
 - [팀](https://github.com/codestates/RoyalDiary-client/wiki/%ED%8C%80)
   - [Working](https://github.com/codestates/RoyalDiary-client/wiki/Working%E2%9C%8F%EF%B8%8F)
   - [Team Rule](https://github.com/codestates/RoyalDiary-client/wiki/Team-Rule)
