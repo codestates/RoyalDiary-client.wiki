@@ -26,7 +26,7 @@
  - Stack : oAuth, React-Hooks, TypeScript, 
  - Contributions
    - **Basic**
-     + 프로젝트 초기설정
+     + 프로젝트 초기설정: React + typescript + Redux, ESLINT + Prettier, Styled Components, 필요한 모듈 세팅
      + figma
    - **Work**
      + 일기쓰기 페이지 구현 
