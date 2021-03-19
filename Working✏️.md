@@ -23,7 +23,7 @@
 <summary>김용재</summary>
 
  - Position : Team Member, Front End
- - Stack : oAuth, React-Hooks, TypeScript, 
+ - Stack : OAuth, React-Hooks, TypeScript, 
  - Contributions
    - **Basic**
      + 프로젝트 초기설정: React + typescript + Redux, ESLINT + Prettier, Styled Components, 필요한 모듈 세팅
