@@ -1,10 +1,8 @@
 ## 메인화면
 ![login](https://user-images.githubusercontent.com/66257825/111865625-7fb65200-89ab-11eb-9de0-6902b7676bbf.gif)
 ![manual1](https://user-images.githubusercontent.com/66257825/111865628-8349d900-89ab-11eb-941e-d280532aa308.gif)
-### 소셜로그인
 ![googlelogin](https://user-images.githubusercontent.com/66257825/111865623-7dec8e80-89ab-11eb-94ca-6fdbe7103309.gif)
 ![kakaologin](https://user-images.githubusercontent.com/66257825/111865624-7e852500-89ab-11eb-8ca8-2b3a6ade9e94.gif)
-![socialModal](https://user-images.githubusercontent.com/66257825/111866001-a1183d80-89ad-11eb-84f5-41fde880a7a3.png)
 ## 회원가입
 ![signup](https://user-images.githubusercontent.com/66257825/111865632-8775f680-89ab-11eb-9c6a-fc279a6ca17b.gif)
 ## 일기쓰기
