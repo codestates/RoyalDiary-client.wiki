@@ -9,6 +9,9 @@
 ![drawing](https://user-images.githubusercontent.com/66257825/111865618-7af19e00-89ab-11eb-9ba3-63d1c72b14f1.gif)
 ![write](https://user-images.githubusercontent.com/66257825/111865634-88a72380-89ab-11eb-9686-e66994dab4dd.gif)
 ![modify](https://user-images.githubusercontent.com/66257825/111865629-847b0600-89ab-11eb-8be7-9bdcec06b0b0.gif)
+## 일기보기
+![Mar-20-2021 18-49-46](https://user-images.githubusercontent.com/66257825/111865895-12a3bc00-89ad-11eb-94f2-cf810374b1f0.gif)
+
 ## 반응형
 ![applicationMedia](https://user-images.githubusercontent.com/66257825/111865611-7331f980-89ab-11eb-91d3-04d22f8ec2f9.gif)
 ![developerMedia](https://user-images.githubusercontent.com/66257825/111865616-7927da80-89ab-11eb-8d4a-d2b7c30d188c.gif)
