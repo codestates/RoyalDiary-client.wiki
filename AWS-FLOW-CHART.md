@@ -1,1 +1,1 @@
-<img src="https://files.slack.com/files-pri/TR5603XSB-F01RH1D7BD5/web_app_reference_architecture_2.png" width="350" height="600">
+![Web App Reference Architecture 2](https://user-images.githubusercontent.com/66257825/111865444-4a5d3480-89aa-11eb-8061-2d5cd468f3eb.png)
