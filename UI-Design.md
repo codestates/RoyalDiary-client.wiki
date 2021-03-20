@@ -1,10 +1,13 @@
-<img src="https://user-images.githubusercontent.com/66257825/111186591-808b6480-85f6-11eb-9d57-40e07870437a.png" width="350" height="600">
-<img src="https://user-images.githubusercontent.com/66257825/111186582-7ff2ce00-85f6-11eb-97e9-2fb6c8d7e59e.png" width="350" height="600">
-<img src="https://user-images.githubusercontent.com/66257825/111186590-808b6480-85f6-11eb-942e-d4b4d923dbce.png" width="350" height="600">
-<img src="https://user-images.githubusercontent.com/66257825/111186588-7ff2ce00-85f6-11eb-8653-c9599f132dfa.png" width="350" height="600">
-<img src="https://user-images.githubusercontent.com/66257825/111186580-7f5a3780-85f6-11eb-97c0-b3e0c0f74930.png" width="350" height="600">
-<img src="https://user-images.githubusercontent.com/66257825/111186564-7bc6b080-85f6-11eb-8054-86a2e1246c6b.png" width="350" height="600">
-<img src="https://user-images.githubusercontent.com/66257825/111186598-8123fb00-85f6-11eb-920d-0c61e78a82ee.png" width="350" height="600">
-
-
-
+![applicationMedia](https://user-images.githubusercontent.com/66257825/111865611-7331f980-89ab-11eb-91d3-04d22f8ec2f9.gif)
+![developerMedia](https://user-images.githubusercontent.com/66257825/111865616-7927da80-89ab-11eb-8d4a-d2b7c30d188c.gif)
+![drawing](https://user-images.githubusercontent.com/66257825/111865618-7af19e00-89ab-11eb-9ba3-63d1c72b14f1.gif)
+![drawMedia](https://user-images.githubusercontent.com/66257825/111865619-7c22cb00-89ab-11eb-8ac5-4b4d921ee537.gif)
+![googlelogin](https://user-images.githubusercontent.com/66257825/111865623-7dec8e80-89ab-11eb-94ca-6fdbe7103309.gif)
+![kakaologin](https://user-images.githubusercontent.com/66257825/111865624-7e852500-89ab-11eb-8ca8-2b3a6ade9e94.gif)
+![login](https://user-images.githubusercontent.com/66257825/111865625-7fb65200-89ab-11eb-9de0-6902b7676bbf.gif)
+![mainMedia](https://user-images.githubusercontent.com/66257825/111865626-80e77f00-89ab-11eb-9285-d300fc6eb530.gif)
+![manual1](https://user-images.githubusercontent.com/66257825/111865628-8349d900-89ab-11eb-941e-d280532aa308.gif)
+![modify](https://user-images.githubusercontent.com/66257825/111865629-847b0600-89ab-11eb-8be7-9bdcec06b0b0.gif)
+![mydiaryMedia](https://user-images.githubusercontent.com/66257825/111865630-85ac3300-89ab-11eb-898d-128a5e07fc21.gif)
+![signup](https://user-images.githubusercontent.com/66257825/111865632-8775f680-89ab-11eb-9c6a-fc279a6ca17b.gif)
+![write](https://user-images.githubusercontent.com/66257825/111865634-88a72380-89ab-11eb-9686-e66994dab4dd.gif)
